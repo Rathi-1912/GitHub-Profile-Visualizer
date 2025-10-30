@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: #fff;
+  width: 400px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  width: 70%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 8px 0 0 8px;
+  outline: none;
+}
+
+.search-box button {
+  padding: 8px 15px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 0 8px 8px 0;
+  cursor: pointer;
+}
+
+.search-box button:hover {
+  background: #0056b3;
+}
+
+.profile {
+  margin-top: 20px;
+}
+
+.profile img {
+  width: 120px;
+  border-radius: 50%;
+}
+
+.profile h2 {
+  margin: 10px 0 5px;
+  color: #333;
+}
+
+.profile p {
+  color: #555;
+  font-size: 14px;
+}
+
+.profile .stats {
+  display: flex;
+  justify-content: space-around;
+  margin: 15px 0;
+}
+
+.profile .repos {
+  text-align: left;
+}
+
+.profile .repos a {
+  display: block;
+  text-decoration: none;
+  color: #007bff;
+  margin: 4px 0;
+}
+
+.profile .repos a:hover {
+  text-decoration: underline;
+}
